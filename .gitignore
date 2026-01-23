@@ -1,0 +1,15 @@
+# Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# ReplyRaptor-specific docs (implementation example, not part of ACP spec)
+replyraptor-llms-v1
+well-known-agent-access
+openapi.yaml
