@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#020617"/>
+  <!-- Block-art style "A" -->
+  <!-- Top peak -->
+  <rect x="12" y="4" width="8" height="4" fill="#34d399"/>
+  <!-- Upper sides -->
+  <rect x="8" y="8" width="4" height="4" fill="#34d399"/>
+  <rect x="20" y="8" width="4" height="4" fill="#34d399"/>
+  <!-- Middle bar -->
+  <rect x="8" y="12" width="16" height="4" fill="#34d399"/>
+  <!-- Lower sides -->
+  <rect x="4" y="16" width="4" height="8" fill="#34d399"/>
+  <rect x="24" y="16" width="4" height="8" fill="#34d399"/>
+  <!-- Feet -->
+  <rect x="4" y="24" width="8" height="4" fill="#34d399"/>
+  <rect x="20" y="24" width="8" height="4" fill="#34d399"/>
+</svg>
