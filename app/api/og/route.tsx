@@ -1,13 +1,8 @@
-import { ImageResponse } from 'next/og'
+import { ImageResponse } from "next/og";
 
-export const runtime = 'edge'
+export const runtime = "edge";
 
 export async function GET() {
-  // Load JetBrains Mono font for ASCII art
-  const fontData = await fetch(
-    new URL('https://fonts.gstatic.com/s/jetbrainsmono/v18/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjPVmUsaaDhw.woff2')
-  ).then((res) => res.arrayBuffer())
-
   // Pad all lines to same length for consistent rendering
   const lines = [
     " █████╗ ██╗  ██╗██████╗",
@@ -24,24 +19,22 @@ export async function GET() {
     (
       <div
         style={{
-          height: '100%',
-          width: '100%',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
-          backgroundColor: '#020617',
-          fontFamily: 'JetBrains Mono',
+          height: "100%",
+          width: "100%",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: "#020617",
         }}
       >
         {/* ASCII Logo */}
         <pre
           style={{
-            color: '#34d399',
-            fontSize: '32px',
+            color: "#34d399",
+            fontSize: "32px",
             lineHeight: 1.1,
-            fontFamily: 'JetBrains Mono',
-            letterSpacing: '-0.05em',
+            fontFamily: "monospace",
             margin: 0,
           }}
         >
@@ -54,8 +47,7 @@ export async function GET() {
             marginTop: 40,
             fontSize: 64,
             fontWeight: 700,
-            color: 'white',
-            fontFamily: 'Inter, system-ui, sans-serif',
+            color: "white",
           }}
         >
           Agent Handoff Protocol
@@ -66,8 +58,7 @@ export async function GET() {
           style={{
             marginTop: 20,
             fontSize: 28,
-            color: '#94a3b8',
-            fontFamily: 'Inter, system-ui, sans-serif',
+            color: "#94a3b8",
           }}
         >
           The open protocol for agent-to-human ownership transfer.
@@ -78,8 +69,7 @@ export async function GET() {
           style={{
             marginTop: 12,
             fontSize: 24,
-            color: 'white',
-            fontFamily: 'Inter, system-ui, sans-serif',
+            color: "white",
           }}
         >
           Agents build. Humans claim. No signup.
@@ -89,13 +79,6 @@ export async function GET() {
     {
       width: 1200,
       height: 630,
-      fonts: [
-        {
-          name: 'JetBrains Mono',
-          data: fontData,
-          style: 'normal',
-        },
-      ],
     }
-  )
+  );
 }
