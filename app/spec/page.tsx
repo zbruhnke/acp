@@ -6,8 +6,8 @@ import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 
 export const metadata: Metadata = {
-  title: 'ACP Specification v1.0 - Agent Claim Protocol',
-  description: 'The complete Agent Claim Protocol specification for agent-to-human ownership transfer.',
+  title: 'AHP Specification v1.0 - Agent Handoff Protocol',
+  description: 'The complete Agent Handoff Protocol specification for agent-to-human ownership transfer.',
 }
 
 function getSpecContent() {
@@ -32,7 +32,7 @@ export default function SpecPage() {
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/" className="flex items-center gap-2">
-              <span className="font-mono font-bold text-emerald-400">ACP</span>
+              <span className="font-mono font-bold text-emerald-400">AHP</span>
             </Link>
             <span className="text-slate-600">/</span>
             <span className="text-slate-300">Specification</span>
@@ -169,8 +169,8 @@ export default function SpecPage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <span className="font-mono font-bold text-emerald-400">ACP</span>
-              <span className="text-slate-500 text-sm">Agent Claim Protocol v1.0</span>
+              <span className="font-mono font-bold text-emerald-400">AHP</span>
+              <span className="text-slate-500 text-sm">Agent Handoff Protocol v1.0</span>
             </div>
             <div className="flex items-center gap-6 text-sm text-slate-400">
               <Link href="/" className="hover:text-white transition-colors">Home</Link>

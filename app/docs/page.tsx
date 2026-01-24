@@ -20,8 +20,8 @@ const Icons = {
 }
 
 export const metadata: Metadata = {
-  title: 'Documentation - Agent Claim Protocol',
-  description: 'Documentation and API reference for implementing the Agent Claim Protocol.',
+  title: 'Documentation - Agent Handoff Protocol',
+  description: 'Documentation and API reference for implementing the Agent Handoff Protocol.',
 }
 
 const EndpointCard = ({
@@ -96,7 +96,7 @@ export default function DocsPage() {
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/" className="flex items-center gap-2">
-              <span className="font-mono font-bold text-emerald-400">ACP</span>
+              <span className="font-mono font-bold text-emerald-400">AHP</span>
             </Link>
             <span className="text-slate-600">/</span>
             <span className="text-slate-300">Documentation</span>
@@ -122,7 +122,7 @@ export default function DocsPage() {
         <div className="mb-12">
           <h1 className="text-4xl font-bold mb-4">Documentation</h1>
           <p className="text-xl text-slate-400">
-            Everything you need to implement ACP in your service or integrate it into your agent.
+            Everything you need to implement AHP in your service or integrate it into your agent.
           </p>
         </div>
 
@@ -142,7 +142,7 @@ export default function DocsPage() {
           >
             <div className="text-blue-400 mb-3">{Icons.server}</div>
             <h2 className="font-semibold text-white group-hover:text-blue-400 transition-colors">For Providers</h2>
-            <p className="text-sm text-slate-400 mt-2">Implement ACP in your SaaS</p>
+            <p className="text-sm text-slate-400 mt-2">Implement AHP in your SaaS</p>
           </Link>
           <Link
             href="#for-agents"
@@ -150,7 +150,7 @@ export default function DocsPage() {
           >
             <div className="text-amber-400 mb-3">{Icons.terminal}</div>
             <h2 className="font-semibold text-white group-hover:text-amber-400 transition-colors">For Agents</h2>
-            <p className="text-sm text-slate-400 mt-2">Integrate ACP into your agent</p>
+            <p className="text-sm text-slate-400 mt-2">Integrate AHP into your agent</p>
           </Link>
         </div>
 
@@ -236,7 +236,7 @@ curl -X POST https://api.replyraptor.com/v1/sandboxes/{sandbox_id}/claim \\
         <section id="for-providers" className="mb-20">
           <h2 className="text-2xl font-bold mb-6">For SaaS Providers</h2>
           <p className="text-slate-400 mb-8">
-            Implementing ACP allows AI agents to create real value in your product without requiring browser-based signup.
+            Implementing AHP allows AI agents to create real value in your product without requiring browser-based signup.
           </p>
 
           <div className="bg-slate-800/30 border border-slate-700/50 rounded-xl p-6 mb-8">
@@ -289,7 +289,7 @@ curl -X POST https://api.replyraptor.com/v1/sandboxes/{sandbox_id}/claim \\
 
           <p className="text-slate-400">
             Read the <Link href="/spec#part-3" className="text-emerald-400 hover:underline">Security Considerations</Link> section
-            of the spec carefully. Non-compliant implementations MUST NOT claim ACP compatibility.
+            of the spec carefully. Non-compliant implementations MUST NOT claim AHP compatibility.
           </p>
         </section>
 
@@ -297,7 +297,7 @@ curl -X POST https://api.replyraptor.com/v1/sandboxes/{sandbox_id}/claim \\
         <section id="for-agents" className="mb-20">
           <h2 className="text-2xl font-bold mb-6">For Agent Developers</h2>
           <p className="text-slate-400 mb-8">
-            ACP-compatible services let your agent create real, working output that humans can claim and own.
+            AHP-compatible services let your agent create real, working output that humans can claim and own.
           </p>
 
           <div className="bg-slate-800/30 border border-slate-700/50 rounded-xl p-6 mb-8">
@@ -306,7 +306,7 @@ curl -X POST https://api.replyraptor.com/v1/sandboxes/{sandbox_id}/claim \\
               <li className="flex gap-3">
                 <span className="text-emerald-400 font-bold">1.</span>
                 <div>
-                  <span className="text-white font-medium">Discover</span> — Fetch <code className="bg-slate-700 px-1 rounded">/.well-known/agent-access</code> to check ACP support and get endpoints
+                  <span className="text-white font-medium">Discover</span> — Fetch <code className="bg-slate-700 px-1 rounded">/.well-known/agent-access</code> to check AHP support and get endpoints
                 </div>
               </li>
               <li className="flex gap-3">
@@ -343,7 +343,7 @@ curl -X POST https://api.replyraptor.com/v1/sandboxes/{sandbox_id}/claim \\
         <section id="api-reference" className="mb-20">
           <h2 className="text-2xl font-bold mb-6">API Reference</h2>
           <p className="text-slate-400 mb-8">
-            Complete API reference for ReplyRaptor's ACP implementation.
+            Complete API reference for ReplyRaptor's AHP implementation.
           </p>
 
           <div className="space-y-4">
@@ -473,8 +473,8 @@ curl -X POST https://api.replyraptor.com/v1/sandboxes/{sandbox_id}/claim \\
         <div className="max-w-6xl mx-auto px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <span className="font-mono font-bold text-emerald-400">ACP</span>
-              <span className="text-slate-500 text-sm">Agent Claim Protocol v1.0</span>
+              <span className="font-mono font-bold text-emerald-400">AHP</span>
+              <span className="text-slate-500 text-sm">Agent Handoff Protocol v1.0</span>
             </div>
             <div className="flex items-center gap-6 text-sm text-slate-400">
               <Link href="/" className="hover:text-white transition-colors">Home</Link>

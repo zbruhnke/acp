@@ -1,6 +1,6 @@
-# ACP
+# AHP
 
-The Agent Claim Protocol (ACP) defines a standard mechanism for AI agents to autonomously provision, populate, and hand off temporary workspaces to humans without requiring browser-based signup flows.
+The Agent Handoff Protocol (AHP) defines a standard mechanism for AI agents to autonomously provision, populate, and hand off temporary workspaces to humans without requiring browser-based signup flows.
 
 ## Commands
 

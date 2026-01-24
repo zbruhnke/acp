@@ -1,4 +1,4 @@
-# Agent Claim Protocol (ACP) Specification
+# Agent Handoff Protocol (AHP) Specification
 
 **Version:** 1.0.0-rc1
 **Status:** Release Candidate
@@ -10,7 +10,7 @@
 
 ### 1. Abstract
 
-The Agent Claim Protocol (ACP) defines a standard mechanism for AI agents to autonomously provision, populate, and hand off temporary workspaces to humans without requiring browser-based signup flows.
+The Agent Handoff Protocol (AHP) defines a standard mechanism for AI agents to autonomously provision, populate, and hand off temporary workspaces to humans without requiring browser-based signup flows.
 
 This protocol enables the "agent builds → human evaluates → human claims" pattern.
 
@@ -95,7 +95,7 @@ GET /.well-known/agent-access
 
 ```json
 {
-  "acp_version": "1.0",
+  "ahp_version": "1.0",
   "provider": {
     "name": "Provider Name",
     "docs": "https://..."
@@ -211,7 +211,7 @@ On successful claim:
 
 ## Part 3: Security Considerations
 
-This section is **normative**. Non-conformant implementations MUST NOT claim ACP compliance.
+This section is **normative**. Non-conformant implementations MUST NOT claim AHP compliance.
 
 ### 8. Threat Model
 
@@ -638,7 +638,7 @@ Providers SHOULD monitor:
 
 ### 24. Compliance Criteria
 
-An implementation is **non-compliant** if it:
+An implementation claiming AHP compliance is **non-compliant** if it:
 
 1. Allows guessable sandbox URLs (<128 bits entropy)
 2. Renders untrusted content in privileged origins
@@ -802,7 +802,7 @@ Agent                                Provider
 
 ## Appendix B: Security Checklist
 
-Before claiming ACP 1.0 compliance:
+Before claiming AHP 1.0 compliance:
 
 **Identifiers:**
 - [ ] Public handles ≥128 bits entropy
