@@ -3,6 +3,13 @@ import { ImageResponse } from "next/og";
 export const runtime = "edge";
 
 export async function GET() {
+  // Fetch JetBrains Mono font for Unicode block characters
+  const fontData = await fetch(
+    new URL(
+      "https://cdn.jsdelivr.net/gh/JetBrains/JetBrainsMono@2.304/fonts/ttf/JetBrainsMono-Regular.ttf"
+    )
+  ).then((res) => res.arrayBuffer());
+
   // Pad all lines to same length for consistent rendering
   const lines = [
     " █████╗ ██╗  ██╗██████╗",
@@ -34,7 +41,7 @@ export async function GET() {
             color: "#34d399",
             fontSize: "32px",
             lineHeight: 1.1,
-            fontFamily: "monospace",
+            fontFamily: "JetBrains Mono",
             margin: 0,
           }}
         >
@@ -79,6 +86,13 @@ export async function GET() {
     {
       width: 1200,
       height: 630,
+      fonts: [
+        {
+          name: "JetBrains Mono",
+          data: fontData,
+          style: "normal",
+        },
+      ],
     }
   );
 }
