@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: "Agent Handoff Protocol",
     images: [
       {
-        url: "/og-image.png",
+        url: "/api/og",
         width: 1200,
         height: 630,
         alt: "AHP - Agent Handoff Protocol",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: "AHP - Agent Handoff Protocol",
     description:
       "The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.",
-    images: ["/og-image.png"],
+    images: ["/api/og"],
   },
 };
 
