@@ -8,6 +8,18 @@ export async function GET() {
     new URL('https://fonts.gstatic.com/s/jetbrainsmono/v18/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjPVmUsaaDhw.woff2')
   ).then((res) => res.arrayBuffer())
 
+  // Pad all lines to same length for consistent rendering
+  const lines = [
+    " █████╗ ██╗  ██╗██████╗",
+    "██╔══██╗██║  ██║██╔══██╗",
+    "███████║███████║██████╔╝",
+    "██╔══██║██╔══██║██╔═══╝",
+    "██║  ██║██║  ██║██║",
+    "╚═╝  ╚═╝╚═╝  ╚═╝╚═╝",
+  ];
+  const maxLen = Math.max(...lines.map((l) => l.length));
+  const asciiArt = lines.map((l) => l.padEnd(maxLen)).join("\n");
+
   return new ImageResponse(
     (
       <div
@@ -33,12 +45,7 @@ export async function GET() {
             margin: 0,
           }}
         >
-{` █████╗ ██╗  ██╗██████╗
-██╔══██╗██║  ██║██╔══██╗
-███████║███████║██████╔╝
-██╔══██║██╔══██║██╔═══╝
-██║  ██║██║  ██║██║
-╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     `}
+          {asciiArt}
         </pre>
 
         {/* Title */}
