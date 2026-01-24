@@ -12,21 +12,12 @@ export const metadata: Metadata = {
       "The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.",
     type: "website",
     siteName: "Agent Handoff Protocol",
-    images: [
-      {
-        url: "/api/og",
-        width: 1200,
-        height: 630,
-        alt: "AHP - Agent Handoff Protocol",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "AHP - Agent Handoff Protocol",
     description:
       "The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.",
-    images: ["/api/og"],
   },
 };
 

@@ -2,11 +2,18 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 
+export const alt = "AHP - Agent Handoff Protocol";
+export const size = {
+  width: 1200,
+  height: 630,
+};
+export const contentType = "image/png";
+
 // Load font at build time
 const fontPath = new URL("./JetBrainsMono-Regular.ttf", import.meta.url);
 const fontData = fetch(fontPath).then((res) => res.arrayBuffer());
 
-export async function GET() {
+export default async function Image() {
   const font = await fontData;
 
   // Pad all lines to same length for consistent rendering
@@ -83,8 +90,7 @@ export async function GET() {
       </div>
     ),
     {
-      width: 1200,
-      height: 630,
+      ...size,
       fonts: [
         {
           name: "JetBrains Mono",

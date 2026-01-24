@@ -21,21 +21,12 @@ export const metadata: Metadata = {
     description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
     url: 'https://www.ahp.wtf',
     siteName: 'AHP',
-    images: [
-      {
-        url: '/api/og',
-        width: 1200,
-        height: 630,
-        alt: 'AHP - Agent Handoff Protocol',
-      },
-    ],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'AHP - Agent Handoff Protocol',
     description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
-    images: ['/api/og'],
   },
   icons: {
     icon: '/favicon.svg',
