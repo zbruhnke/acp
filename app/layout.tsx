@@ -13,7 +13,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://acp.dev'),
+  metadataBase: new URL('https://www.agent-acp.com'),
   title: 'ACP - Agent Claim Protocol',
   description: 'The open protocol for agent-to-human ownership transfer.',
 }
