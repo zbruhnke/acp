@@ -10,11 +10,20 @@ export const metadata: Metadata = {
     description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
     type: 'website',
     siteName: 'Agent Claim Protocol',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'ACP - Agent Claim Protocol',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ACP - Agent Claim Protocol',
     description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
+    images: ['/og-image.png'],
   },
 }
 
