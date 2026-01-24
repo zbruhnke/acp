@@ -10,6 +10,10 @@ export const size = {
 export const contentType = 'image/png'
 
 export default async function Image() {
+  const jetbrainsMonoData = await fetch(
+    new URL('https://github.com/JetBrains/JetBrainsMono/raw/master/fonts/ttf/JetBrainsMono-Regular.ttf')
+  ).then((res) => res.arrayBuffer())
+
   return new ImageResponse(
     (
       <div
@@ -21,18 +25,18 @@ export default async function Image() {
           alignItems: 'center',
           justifyContent: 'center',
           backgroundColor: '#020617',
-          fontFamily: 'monospace',
+          fontFamily: 'JetBrains Mono',
         }}
       >
         {/* ASCII Logo */}
         <pre
           style={{
             color: '#10b981',
-            fontSize: 28,
-            lineHeight: 1.1,
+            fontSize: 32,
+            lineHeight: 1.15,
             margin: 0,
-            fontFamily: 'monospace',
-            letterSpacing: '-0.05em',
+            fontFamily: 'JetBrains Mono',
+            whiteSpace: 'pre',
           }}
         >
 {` █████╗  ██████╗██████╗
@@ -52,6 +56,7 @@ export default async function Image() {
             color: 'white',
             marginTop: 40,
             letterSpacing: '-0.02em',
+            fontFamily: 'JetBrains Mono',
           }}
         >
           Agent Claim Protocol
@@ -64,6 +69,7 @@ export default async function Image() {
             fontSize: 28,
             color: '#94a3b8',
             marginTop: 20,
+            fontFamily: 'JetBrains Mono',
           }}
         >
           The open protocol for agent-to-human ownership transfer
@@ -76,6 +82,7 @@ export default async function Image() {
             fontSize: 24,
             color: 'white',
             marginTop: 12,
+            fontFamily: 'JetBrains Mono',
           }}
         >
           Agents build. Humans claim. No signup.
@@ -98,6 +105,7 @@ export default async function Image() {
               padding: '8px 16px',
               borderRadius: 20,
               border: '1px solid rgba(16, 185, 129, 0.3)',
+              fontFamily: 'JetBrains Mono',
             }}
           >
             v1.0.0-rc1
@@ -111,6 +119,7 @@ export default async function Image() {
               padding: '8px 16px',
               borderRadius: 20,
               border: '1px solid rgba(16, 185, 129, 0.2)',
+              fontFamily: 'JetBrains Mono',
             }}
           >
             Open Spec
@@ -124,6 +133,7 @@ export default async function Image() {
               padding: '8px 16px',
               borderRadius: 20,
               border: '1px solid rgba(16, 185, 129, 0.2)',
+              fontFamily: 'JetBrains Mono',
             }}
           >
             MIT License
@@ -133,6 +143,14 @@ export default async function Image() {
     ),
     {
       ...size,
+      fonts: [
+        {
+          name: 'JetBrains Mono',
+          data: jetbrainsMonoData,
+          style: 'normal',
+          weight: 400,
+        },
+      ],
     }
   )
 }
