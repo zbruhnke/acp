@@ -413,6 +413,7 @@ Public sandbox handles MUST be treated as bearer secrets.
 |-------|-----------------|-----------|
 | Publish | MUST rotate | Leaked preview URLs must not grant published access |
 | Claim | MUST rotate | Leaked sandbox URLs must not grant workspace access |
+| Un-publish | MUST NOT rotate | Same handle can be re-published; preview access unchanged |
 
 **Behavior:**
 
