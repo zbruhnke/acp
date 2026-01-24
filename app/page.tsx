@@ -7,8 +7,14 @@ export const metadata: Metadata = {
   description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
   openGraph: {
     title: 'ACP - Agent Claim Protocol',
-    description: 'The open protocol for agent-to-human ownership transfer.',
+    description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
     type: 'website',
+    siteName: 'Agent Claim Protocol',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'ACP - Agent Claim Protocol',
+    description: 'The open protocol for agent-to-human ownership transfer. Agents build. Humans claim. No signup.',
   },
 }
 
