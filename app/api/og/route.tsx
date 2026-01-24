@@ -2,13 +2,12 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 
+// Load font at build time
+const fontPath = new URL("./JetBrainsMono-Regular.ttf", import.meta.url);
+const fontData = fetch(fontPath).then((res) => res.arrayBuffer());
+
 export async function GET() {
-  // Fetch JetBrains Mono font for Unicode block characters
-  const fontData = await fetch(
-    new URL(
-      "https://cdn.jsdelivr.net/gh/JetBrains/JetBrainsMono@2.304/fonts/ttf/JetBrainsMono-Regular.ttf"
-    )
-  ).then((res) => res.arrayBuffer());
+  const font = await fontData;
 
   // Pad all lines to same length for consistent rendering
   const lines = [
@@ -89,7 +88,7 @@ export async function GET() {
       fonts: [
         {
           name: "JetBrains Mono",
-          data: fontData,
+          data: font,
           style: "normal",
         },
       ],
