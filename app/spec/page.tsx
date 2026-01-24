@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 }
 
 function getSpecContent() {
-  const filePath = path.join(process.cwd(), 'agent-client-protocol-v1-rc1')
+  const filePath = path.join(process.cwd(), 'agent-handoff-protocol-v1-rc1')
   const content = fs.readFileSync(filePath, 'utf8')
   return content
 }
@@ -42,7 +42,7 @@ export default function SpecPage() {
               Docs
             </Link>
             <a
-              href="https://github.com/zbruhnke/acp"
+              href="https://github.com/zbruhnke/ahp"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-slate-400 hover:text-white transition-colors"

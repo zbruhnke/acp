@@ -106,7 +106,7 @@ export default function DocsPage() {
               Spec
             </Link>
             <a
-              href="https://github.com/zbruhnke/acp"
+              href="https://github.com/zbruhnke/ahp"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-slate-400 hover:text-white transition-colors"

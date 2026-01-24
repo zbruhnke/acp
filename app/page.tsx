@@ -343,7 +343,7 @@ export default function HomePage() {
               Docs
             </Link>
             <a
-              href="https://github.com/zbruhnke/acp"
+              href="https://github.com/zbruhnke/ahp"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-slate-400 hover:text-white transition-colors"
@@ -380,7 +380,7 @@ export default function HomePage() {
                 Read the Spec
               </Link>
               <a
-                href="https://github.com/zbruhnke/acp"
+                href="https://github.com/zbruhnke/ahp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg border border-slate-700 transition-colors"
@@ -770,7 +770,7 @@ export default function HomePage() {
               Read the Spec
             </Link>
             <a
-              href="https://github.com/zbruhnke/acp"
+              href="https://github.com/zbruhnke/ahp"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg border border-slate-700 transition-colors"
@@ -805,7 +805,7 @@ export default function HomePage() {
                 Docs
               </Link>
               <a
-                href="https://github.com/zbruhnke/acp"
+                href="https://github.com/zbruhnke/ahp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white transition-colors"
